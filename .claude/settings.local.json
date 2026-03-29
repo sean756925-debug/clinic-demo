@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(cd:*)",
+      "Bash(pip:*)",
+      "Bash(python:*)",
+      "Bash(git:*)",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)",
+      "Bash(cat:*)",
+      "Read",
+      "Edit",
+      "Write",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(pip install:*)",
+      "Bash(python seed.py)",
+      "Bash(curl -s -X POST http://localhost:8000/api/auth/login -H \"Content-Type: application/json\" -d '{\"\"\"\"username\"\"\"\":\"\"\"\"np_admin\"\"\"\",\"\"\"\"password\"\"\"\":\"\"\"\"clinic2025\"\"\"\"}')",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(''''Token:'''', d[''''access_token''''][:40]+''''...''''\\)\")",
+      "Bash(npm run:*)",
+      "Bash(pip show:*)",
+      "Bash(netstat -ano)"
+    ],
+    "defaultMode": "auto"
+  }
+}
